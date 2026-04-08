@@ -2,6 +2,9 @@ import { motion } from "motion/react";
 import { Download, GraduationCap, Laptop, Layers } from "lucide-react";
 import "./Resume.css";
 
+const resumeViewUrl = "https://drive.google.com/file/d/1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN/view?usp=sharing";
+const resumeDownloadUrl = "https://drive.google.com/uc?export=download&id=1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN";
+
 export function Resume() {
   const fadeRight = {
     hidden: { opacity: 0, x: 80 },
@@ -44,10 +47,15 @@ export function Resume() {
           viewport={{ once: true }}
           className="resume-download-top"
         >
-          <a href="/resume.pdf" download className="download-btn">
-            <Download size={20} />
-            Download Resume
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <a href={resumeViewUrl} target="_blank" rel="noopener noreferrer" className="download-btn">
+              View Resume
+            </a>
+            <a href={resumeDownloadUrl} download className="download-btn">
+              <Download size={20} />
+              Download Resume
+            </a>
+          </div>
         </motion.div>
 
         {/* PROFILE BOX */}
@@ -65,7 +73,7 @@ export function Resume() {
             transition={{ duration: 0.6 }}
             className="profile-name"
           >
-            Kunj D. Desai
+            Manikandan S
           </motion.h3>
 
           <motion.p
@@ -75,9 +83,9 @@ export function Resume() {
             transition={{ delay: 0.2, duration: 0.7 }}
             className="profile-info"
           >
-            📚 B.Tech — Artificial Intelligence & Data Science<br />
-            📍 Surat, Gujarat, India<br />
-            📩 kunjd2803@gmail.com | 📱 +91 8758209508
+            📚 Master of Computer Applications (MCA)<br />
+            📍 Chennai, Tamil Nadu<br />
+            📩 manikandann916@gmail.com | 📱 +91 7358504061
           </motion.p>
 
           <motion.p
@@ -87,9 +95,9 @@ export function Resume() {
             transition={{ delay: 0.35, duration: 0.7 }}
             className="profile-summary"
           >
-            Passionate AI engineer experienced in Computer Vision, Deep Learning,
-            and end-to-end AI deployment. Skilled in Python, TensorFlow, PyTorch,
-            and always driven to build impactful solutions.
+            Performance-driven Java backend developer with 5+ years of experience in
+            banking and insurance sectors. Specialized in Spring Boot microservices,
+            RESTful APIs, AWS deployments, and high-volume system optimization.
           </motion.p>
         </motion.div>
 
@@ -125,22 +133,10 @@ export function Resume() {
           <div className="resume-list">
             {[
               {
-                degree: "B.Tech in Artificial Intelligence & Data Science",
-                school: "S.C.E.T — Sarvajanik University, Surat",
-                period: "2022 – 2026",
-                detail: "Current GPA: 9.0",
-              },
-              {
-                degree: "Higher Secondary (12th)",
-                school: "RSM Poonawala School",
-                period: "2020 – 2022",
-                detail: "78%",
-              },
-              {
-                degree: "Secondary (10th)",
-                school: "Ambika Niketan School",
-                period: "2019 – 2020",
-                detail: "85%",
+                degree: "Master of Computer Applications (MCA)",
+                school: "B. S. Abdur Rahman University, Chennai",
+                period: "Completed",
+                detail: "Aggregate: 8.17 CGPA",
               },
             ].map((edu, i) => (
               <motion.div
@@ -183,10 +179,10 @@ export function Resume() {
 
           <ul className="project-list">
             {[
-              "- Breast Cancer Detection using YOLO + Ensemble CNN",
-              "- DocuChat – Document Q&A Chatbot (Gemini API)",
-              "- Indian Sign Language Interpreter — in progress",
-              "- Mental Health Analyzer using NLP",
+              "- Real-Time Onboarding System for high-value banking workflows",
+              "- Investigation Loss Mitigation Platform on AWS",
+              "- Hospital Portal with Spring Boot and Vue.js",
+              "- Easy Finance Tracker with voice-enabled expense tracking",
             ].map((project, i) => (
               <motion.li
                 key={i}
@@ -224,9 +220,9 @@ export function Resume() {
 
           <div className="skill-tags">
             {[
-              "Python","C","C++","Java","TensorFlow","PyTorch","OpenCV",
-              "Scikit-learn","YOLO","Streamlit","React","MySQL",
-              "MongoDB","NLP","ML","DL","XAI","Creativity","Teamwork"
+              "Java","Spring Boot","Spring Data JPA","Microservices","RESTful APIs",
+              "AWS","Docker","CI/CD","PostgreSQL","Oracle","SQL Server",
+              "Git","Jenkins","Maven","Vue.js","GitHub Copilot","Postman"
             ].map((skill, i) => (
               <motion.span
                 key={skill}

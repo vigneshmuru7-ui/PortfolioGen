@@ -1,64 +1,31 @@
 import React, { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { Github, ExternalLink } from "lucide-react";
 import "./projects.css";
 
 const PROJECTS = [
   {
-    title: "🩺 Mammogram Malignancy Detector",
-    desc: "Hybrid CNN + YOLOv8 ensemble for full-image breast cancer detection with ROI preprocessing and sliding-window inference.",
-    ss: "/mamo.png",
-    tech: ["TensorFlow", "Keras", "OpenCV", "YOLOv8"],
-    live: "#",
-    code: "https://github.com/kunjdesai/mammo-detector",
+    title: "🏦 Real-Time Onboarding System",
+    desc: "Engineered onboarding workflows for high-value banking transactions with improved throughput and reliability.",
+    ss: "/TCS.jpg",
+    tech: ["PEGA","Service Bench","Java", "Spring Boot", "Oracle","PostgreSQL","Graphql", "Control-M"],
   },
   {
-    title: "🧠 Mental Health Analyzer",
-    desc: "NLP-based system that analyzes user text for anxiety, stress, and depression indicators.",
-    ss: "/mentalhealth.jpg",
-    tech: ["Python", "Transformers", "NLTK", "scikit-learn"],
-    live: "https://mental-health-analyzer.streamlit.app/",
-    code: "https://github.com/kunj2803/Mental-Health-Analyzer",
-  },
-  {
-    title: "🤖 Indian Sign Language Interpreter",
-    desc: "Real-time gesture recognition using Mediapipe + TensorFlow for sign-to-text translation.",
-    ss: "/ISL.png",
-    tech: ["Mediapipe", "TensorFlow", "React", "Flask"],
-    live: "#",
-    code: "https://github.com/kunjdesai/ISL-Interpreter",
-  },
-  {
-    title: "💼 Portfolio Website",
-    desc: "Modern portfolio built with React + Framer Motion with smooth animations and clean UI.",
+    title: "🛡 Investigation Loss Mitigation Platform",
+    desc: "Built cloud-native insurance domain application with scalable microservices and secure service integrations.",
     ss: "/portfolio.jpg",
-    tech: ["React", "Framer Motion", "Tailwind CSS"],
-    live: "https://kunj-desai.vercel.app/",
-    code: "https://github.com/kunj2803/Kunj-Portfolio",
+    tech: ["Spring Boot","PostgreSQL","JAVA","Docker","Micro services", "AWS Lambda", "S3", "ECS"],
   },
   {
-    title: "💬 DocuChat – Gemini AI Chatbot",
-    desc: "Gemini-powered PDF analyzer that answers queries from uploaded documents.",
-    ss: "/Docuchat.png",
-    tech: ["Gemini API", "LangChain", "Python", "Streamlit"],
-    live: "https://docuchat-chatbot.streamlit.app/",
-    code: "https://github.com/kunj2803/Docuchat-Chatbot",
+    title: "🏥 Hospital Portal",
+    desc: "Delivered full-stack hospital operations portal with maintainable backend architecture and Vue.js-based frontend integration.",
+    ss: "/photo.jpg",
+    tech: ["Java", "Spring Boot", "Vue.js", "REST APIs"],
   },
   {
-    title: "📊 ProfileX – Data Profiler",
-    desc: "Smart data profiling dashboard for CSV datasets — summary, visualization, and cleaning.",
+    title: "💳 Easy Finance Tracker",
+    desc: "Built an AI-enhanced finance tracker with voice-enabled expense input and analytics-focused backend APIs.",
     ss: "/ProfileX.png",
-    tech: ["Streamlit", "Pandas", "Plotly"],
-    live: "https://profilex.streamlit.app/",
-    code: "https://github.com/kunjdesai/ProfileX",
-  },
-  {
-    title: "🧬 Breast Cancer Prediction",
-    desc: "ML pipeline using SVC, RF, and XGBoost with SMOTE for dataset balancing.",
-    ss: "/breastpred.jpg",
-    tech: ["scikit-learn", "XGBoost", "Pandas"],
-    live: "#",
-    code: "https://github.com/kunjdesai/BreastCancerPrediction",
+    tech: ["Spring Boot", "React Native","PostgreSQL", "Render","Supabase", "GitHub Copilot"],
   },
 ];
 
@@ -99,7 +66,7 @@ export default function Projects() {
             visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
           }}
         >
-          A collection of my major works — blending research, AI innovation.
+          Professional backend and full-stack projects aligned with enterprise delivery experience.
         </motion.p>
 
         {/* Grid */}
@@ -141,26 +108,6 @@ export default function Projects() {
                       {t}
                     </span>
                   ))}
-                </div>
-
-                <div className="project-links">
-                  <motion.a
-                    href={p.code}
-                    target="_blank"
-                    whileHover={{ scale: 1.08 }}
-                    className="code-btn"
-                  >
-                    <Github size={14} /> Code
-                  </motion.a>
-
-                  <motion.a
-                    href={p.live}
-                    target="_blank"
-                    whileHover={{ scale: 1.08 }}
-                    className="live-btn"
-                  >
-                    <ExternalLink size={14} /> Live
-                  </motion.a>
                 </div>
               </div>
             </motion.div>

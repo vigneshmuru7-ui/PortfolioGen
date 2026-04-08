@@ -1,13 +1,11 @@
 import React, { useState, useEffect } from "react";
-import { color, motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import "./Home.css";
 
 const githubLogo = "/github.png";
 const linkedinLogo = "/linkedin.png";
 const gmailLogo = "/gmail.png";
-const instagramLogo = "/insta.png";
-const facebookLogo = "/facebook.png";
 const leetcodeLogo = "/leetcode.png";
 const whatsappLogo = "/whatsapp.png";
 
@@ -17,28 +15,25 @@ interface HeroProps {
 
 export function Home({ theme }: HeroProps) {
   const roles = [
-    "AI Enthusiast",
-    "Machine Learning Engineer",
-    "Deep Learning Expert",
-    "Computer Vision Researcher",
-    "Developer",
+    "Senior Java Backend Developer",
+    "Spring Boot Specialist",
+    "AWS Cloud Practitioner",
+    "Full Stack Developer",
   ];
 
   const connectLinks = [
-    { img: linkedinLogo, link: "https://www.linkedin.com/in/kunj-desai-07717b293/" },
-    { img: gmailLogo, link: "mailto:kunjd2803@gmail.com" },
-    { img: whatsappLogo, link: "https://wa.me/+918758209508" },
-    { img: instagramLogo, link: "https://www.instagram.com/kunj_2834/" },
-    { img: facebookLogo, link: "https://www.facebook.com/kunj.desai.222608" },
+    { img: linkedinLogo, link: "https://www.linkedin.com/in/manikandan-s-se" },
+    { img: gmailLogo, link: "mailto:manikandann916@gmail.com" },
+    { img: whatsappLogo, link: "https://wa.me/917358504061" },
   ];
 
   const workLinks = [
-    { img: githubLogo, link: "https://github.com/kunj2803" },
-    { img: leetcodeLogo, link: "https://leetcode.com/u/Kunj_2803" },
+    { img: githubLogo, link: "https://github.com/ManikandanBritto" },
+    { img: leetcodeLogo, link: "https://leetcode.com/u/S_Manikandan/" },
   ];
 
   const [typedRoles, setTypedRoles] = useState("");
-  const rolesText = "Artificial Intelligence Engineer | Frontend Developer | Tech Explorer";
+  const rolesText = "Senior Java Backend Developer | Spring Boot | Microservices | AWS";
 
   useEffect(() => {
     let i = 0;
@@ -50,14 +45,14 @@ export function Home({ theme }: HeroProps) {
     return () => clearInterval(interval);
   }, []);
 
-  const containerVariants = {
+  const containerVariants: Variants = {
     hidden: { opacity: 0 },
-    visible: { opacity: 1, transition: { staggerChildren: 0.2, when: "beforeChildren" } },
+    visible: { opacity: 1, transition: { staggerChildren: 0.2, delayChildren: 0.3 } },
   };
 
-  const itemVariants = {
+  const itemVariants: Variants = {
     hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0, transition: { type: "spring", stiffness: 80 } },
+    visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
   };
 
 
@@ -66,14 +61,14 @@ export function Home({ theme }: HeroProps) {
       <div
         className="hero-bg"
         style={{
-          backgroundImage: `url(${theme === "light" ? "/j.jpg" : "/Hero.jpg"})`,
+          backgroundImage: `url(${theme === "light" ? "/j.png" : "/Hero.png"})`,
         }}
       />
 
       <motion.div className="hero-content" variants={containerVariants} initial="hidden" animate="visible">
         <motion.h1 className="hero-name" variants={itemVariants}>
           Hi! I’m <br />
-          <span className="gradient-text hero-name-line">KUNJ DESAI</span>
+          <span className="gradient-text hero-name-line">MANIKANDAN S</span>
           <motion.div className="hero-line" variants={itemVariants} />
         </motion.h1>
 
@@ -82,9 +77,9 @@ export function Home({ theme }: HeroProps) {
         </motion.p>
 
         <motion.p className="hero-intro" variants={itemVariants}>
-          Creating AI-powered solutions. 
-          Building modern web experiences. 
-          Solving real-world problems with technology.
+          Building scalable backend platforms for banking and insurance systems.
+          Delivering secure APIs, cloud-ready services, and reliable high-volume workflows.
+          Turning complex business flows into robust production software.
         </motion.p>
 
         <motion.div className="hero-roles" variants={itemVariants}>
@@ -97,11 +92,11 @@ export function Home({ theme }: HeroProps) {
 
         <motion.div className="hero-info" variants={itemVariants}>
           {[
-            { label: "📍 Location", value: "Surat, Gujarat, India" },
-            { label: "💼 Expertise", value: "AI/ML, Problem Solving" },
-            { label: "📞 Contact", value: "kunjd2803@gmail.com" },
+            { label: "📍 Location", value: "Chennai, Tamil Nadu" },
+            { label: "💼 Expertise", value: "Java, Spring Boot, Microservices, AWS" },
+            { label: "📞 Contact", value: "manikandann916@gmail.com" },
           ].map((info, i) => (
-            <motion.div key={i} className="info-card" whileHover={{ scale: 1.05, y: -3 }} variants={itemVariants}>
+            <motion.div key={i} className={`info-card ${info.label.includes("Contact") ? "info-card-contact" : ""}`} whileHover={{ scale: 1.05, y: -3 }} variants={itemVariants}>
               <h4>{info.label}</h4>
               <p>{info.value}</p>
             </motion.div>

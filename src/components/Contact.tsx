@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "motion/react";
 import emailjs from "emailjs-com";
-import { Mail, MapPin, Phone, Send, Github, Linkedin, Instagram, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Phone, Send, Linkedin, MessageCircle, FileText } from "lucide-react";
 
 export function Contact() {
   const [form, setForm] = useState({
@@ -59,17 +59,16 @@ export function Contact() {
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email", value: "kunjd2803@gmail.com" },
-    { icon: Phone, label: "Phone", value: "+91 8758209508" },
-    { icon: MapPin, label: "Location", value: "Surat, Gujarat, India" },
+    { icon: Mail, label: "Email", value: "manikandann916@gmail.com" },
+    { icon: Phone, label: "Phone", value: "+91 7358504061" },
+    { icon: MapPin, label: "Location", value: "Chennai, Tamil Nadu" },
   ];
 
   const quickLinks = [
-    { icon: Github, url: "https://github.com/kunj2803" },
-    { icon: Linkedin, url: "https://www.linkedin.com/in/kunj-desai-07717b293/" },
-    { icon: Mail, url: "mailto:kunjd2803@gmail.com" },
-    { icon: MessageCircle, url: "https://wa.me/+918758209508" },
-    { icon: Instagram, url: "https://www.instagram.com/kunj_2834/" },
+    { icon: Linkedin, url: "https://www.linkedin.com/in/manikandan-s-se" },
+    { icon: Mail, url: "mailto:manikandann916@gmail.com" },
+    { icon: MessageCircle, url: "https://wa.me/917358504061" },
+    { icon: FileText, url: "https://drive.google.com/file/d/1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN/view?usp=sharing" },
   ];
 
   return (
@@ -104,7 +103,7 @@ export function Contact() {
             </h3>
 
             <p className="text-gray-600 dark:text-white/70 mb-8">
-              Whether it’s a new project or collaboration — I’d love to hear from you!
+              Looking for backend development collaboration, API engineering, or system modernization support.
             </p>
 
             {/* CONTACT INFO */}

@@ -52,7 +52,7 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
           transition={{ duration: 1.4, ease: "easeOut" }}
           className="intro-title"
         >
-          Welcome to My World
+          Welcome to My Portfolio
         </motion.h1>
 
         <div className="intro-progress">
@@ -76,9 +76,9 @@ export default function IntroVideo({ onFinish }: { onFinish?: () => void }) {
 
           <span className="progress-text">
             {progress < 34
-              ? "Launching creativity..."
+              ? "Launching Portfolio..."
               : progress < 67
-              ? "Designing possibilities..."
+              ? "Designing Portfolio..."
               : "Going global..."}
           </span>
         </div>

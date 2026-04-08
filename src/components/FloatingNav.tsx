@@ -1,22 +1,12 @@
 import { motion } from "framer-motion"; 
-import { Github, Linkedin, Twitter, Instagram, Mail } from 'lucide-react';
+import { Linkedin, Mail, FileText, Phone } from 'lucide-react';
 
 export function FloatingNav() {
   const socialLinks = [
-    { icon: Github, href: 'https://github.com/kunj2803', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/kunj-desai-07717b293/', label: 'LinkedIn' },
-    { icon: Twitter, href: '#', label: 'Twitter' },
-    { icon: Instagram, href: 'https://www.instagram.com/kunj_2834/', label: 'Instagram' },
-    { 
-      icon: () => (
-        <svg viewBox="0 0 24 24" className="w-5 h-5" fill="currentColor">
-          <path d="M13.483 0v7.5h5.016l-7.5 9.5v-7.5H6L13.483 0zM10.988 7.5H6L13.483 0v7.5h-2.495zm2.495 9.5v-7.5h5.016l-7.511 9.5v-2z" />
-        </svg>
-      ), 
-      href: 'https://leetcode.com/kunj_2803', 
-      label: 'LeetCode' 
-    },
-    { icon: Mail, href: 'mailto:kunjd2803@gmail.com', label: 'Email' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/manikandan-s-se', label: 'LinkedIn' },
+    { icon: Mail, href: 'mailto:manikandann916@gmail.com', label: 'Email' },
+    { icon: Phone, href: 'https://wa.me/917358504061', label: 'WhatsApp' },
+    { icon: FileText, href: 'https://drive.google.com/file/d/1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN/view?usp=sharing', label: 'Resume' },
   ];
 
   return (

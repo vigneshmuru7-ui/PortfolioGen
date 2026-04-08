@@ -101,10 +101,10 @@ export function About() {
 
   /* ===== COUNTERS ===== */
   const counters = [
-    { icon: Code, label: "Projects Completed", value: 7 },
-    { icon: Timer, label: "Years Experience in Ai", value: 2 },
-    { icon: Cpu, label: "Technologies Mastered", value: 10 },
-    { icon: Trophy, label: "LeetCode Solved", value: 1000 },
+    { icon: Code, label: "Professional Projects", value: 4 },
+    { icon: Timer, label: "Years Experience", value: 5 },
+    { icon: Cpu, label: "Core Technologies", value: 14 },
+    { icon: Trophy, label: "Major Certifications", value: 2 },
   ];
 
   const [countValues, setCountValues] = useState(counters.map(() => 0));
@@ -162,7 +162,7 @@ export function About() {
             className="about-image"
             style={{ width: `${getImageWidth()}%`, transform: getImageTransform() }}
           >
-            <img src="./temp.jpg" alt="Profile" />
+            <img src="./temp.png" alt="Profile" />
           </div>
 
           {/* INFO PANEL */}
@@ -185,19 +185,21 @@ export function About() {
               </h2>
 
               <p>
-                I’m Kunj Desai, a tech-driven learner passionate about building real-world solutions.
-                I enjoy exploring AI, machine learning, and innovative software development.
-                I’m eager to contribute my skills and grow in a challenging professional environment.
+                I am Manikandan S, a performance-driven Java backend developer with over 5 years
+                of experience in banking and insurance domains. I specialize in Spring Boot,
+                microservices architecture, and RESTful APIs for enterprise platforms.
               </p>
 
               <p>
-                Beyond code, I enjoy exploring design, experimenting with motion and interaction,
-                blending creativity with technical precision. My goal is to build solutions that not only perform — but also inspire.
+                At Standard Chartered GBS, I focus on optimizing high-volume onboarding and report
+                systems while improving reliability and secure integrations. I have delivered
+                measurable automation improvements in complex downstream workflows.
               </p>
 
               <p>
-                4th-year B.Tech AI Engineering student with hands-on experience in ML & DL Projects.
-                Proficient in Python, PyTorch, TensorFlow, and data preprocessing. Seeking internship opportunities to contribute to impactful AI solutions.
+                My technical focus includes Java 8-21, Spring Data JPA, Oracle and PostgreSQL,
+                AWS services, Docker, CI/CD, and Vue.js collaboration. I enjoy building systems
+                that are maintainable, scalable, and production ready.
               </p>
             </div>
           </div>
@@ -219,12 +221,12 @@ export function About() {
 
       {/* HOBBIES SECTION */}
       <div className={`about-hobbies ${hobbiesVisible ? "hobbies-show" : "hobbies-hidden"}`}>
-        <h2>Hobbies</h2>
+        <h2>Interests</h2>
         <div className="hobby-grid">
-          <div className="hobby">🎧 Listening to Music</div>
-          <div className="hobby">📷 Photography</div>
-          <div className="hobby">🎮 Gaming</div>
-          <div className="hobby">🏀 Sports & Fitness</div>
+          <div className="hobby">☁️ Building Side Projects</div>
+          <div className="hobby">🧩 Exploring AI Tools/Gen AI</div>
+          <div className="hobby">📈 Automation and Productivity hacks</div>
+          <div className="hobby">⚙️ Video Creation/Editing</div>
         </div>
       </div>
     </section>

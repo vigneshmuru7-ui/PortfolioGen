@@ -4,14 +4,11 @@ import "./Certificates.css";
 
 const CERTS = {
   tech: [
-    { title: "Flipkart Hackathon", org: "Flipkart", date: "2022", img: "/certs/flipkart.jpg" },
-    { title: "Solution Challenge", org: "Google Developers", date: "2023", img: "/certs/hack2skill.png" },
-    { title: "ADira", org: "SCET AI Club", date: "2025", img: "/certs/adira.png" },
+    { title: "Pega Certified Senior System Architect (CSSA)", org: "Pegasystems", date: "Professional", img: "/certs/1.jpg" },
+    { title: "Pega Certified System Architect (CSA)", org: "Pegasystems", date: "Professional", img: "/certs/2.jpg" },
   ],
   other: [
-    { title: "Codathon", org: "SCET Tech Fest", date: "2025", img: "/certs/codathon.png" },
-    { title: "Bugbuzz", org: "SCET Tech Fest", date: "2025", img: "/certs/bugbuzz.png" },
-    { title: "Dataloom", org: "SCET", date: "2024", img: "/certs/dataloom.png" },
+    { title: "Enterprise Banking and Insurance Delivery", org: "5+ Years Industry Experience", date: "2020 - Present", img: "/certs/3.jpg" },
   ],
 };
 
@@ -73,6 +70,10 @@ export default function Certificates() {
             </motion.div>
           ))}
         </div>
+
+        {CERTS[tab].length === 0 && (
+          <p className="cert-subtitle">No entries available in this category.</p>
+        )}
       </motion.div>
 
       {/* MODAL PREVIEW */}

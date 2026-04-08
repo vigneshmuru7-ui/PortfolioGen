@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import { motion, useAnimation, useInView } from "framer-motion";
 import "./Skills.css";
+import pegaLogo from "../../pega.svg";
 
 interface SkillRow {
   title: string;
@@ -8,20 +9,21 @@ interface SkillRow {
 }
 
 const SKILLS = [
-  { name: "Python", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
-  { name: "C", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" },
-  { name: "C++", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" },
   { name: "Java", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
-  { name: "HTML", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
-  { name: "CSS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
-  { name: "JavaScript", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
-  { name: "React", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
-  { name: "MySQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
-  { name: "MongoDB", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" },
+  { name: "Spring Boot", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" },
+  { name: "PostgreSQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
+  { name: "Oracle", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" },
+  { name: "SQL Server", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" },
+  { name: "AWS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" },
+  { name: "Docker", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
+  { name: "Jenkins", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" },
+  { name: "Maven", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" },
   { name: "Git", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
-  { name: "TensorFlow", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" },
-  { name: "PyTorch", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" },
-  { name: "OpenCV", logo: "https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" },
+  { name: "Vue.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" },
+  { name: "Postman", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" },
+  { name: "Linux", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" },
+  { name: "PEGA", logo: pegaLogo },
+  { name: "GitHub Copilot", logo: "https://cdn.simpleicons.org/githubcopilot/00ADEF" },
 ];
 
 const ROWS: SkillRow[][] = [
@@ -29,57 +31,55 @@ const ROWS: SkillRow[][] = [
     {
       title: "Programming Languages",
       items: [
-        { name: "Python", level: 95 },
-        { name: "C", level: 80 },
-        { name: "C++", level: 85 },
-        { name: "Java", level: 70 },
+        { name: "Java 8/11/17/21", level: 95 },
+        { name: "SQL", level: 88 },
+        { name: "Shell Scripting", level: 82 },
       ],
     },
     {
-      title: "Web Technologies",
+      title: "Frameworks",
       items: [
-        { name: "HTML", level: 95 },
-        { name: "CSS", level: 90 },
-        { name: "JavaScript", level: 85 },
-        { name: "React", level: 80 },
+        { name: "Spring Boot", level: 94 },
+        { name: "Spring Data JPA", level: 90 },
+        { name: "PEGA", level: 80 },
+        { name: "Vue.js", level: 78 },
       ],
     },
     {
-      title: "Databases & Tools",
+      title: "Databases",
       items: [
-        { name: "MySQL", level: 80 },
-        { name: "MongoDB", level: 75 },
-        { name: "Git", level: 85 },
+        { name: "PostgreSQL", level: 88 },
+        { name: "Oracle", level: 90 },
+        { name: "SQL Server", level: 82 },
       ],
     },
     {
-      title: "Frameworks & Libraries",
+      title: "Cloud and DevOps",
       items: [
-        { name: "TensorFlow", level: 70 },
-        { name: "PyTorch", level: 75 },
-        { name: "OpenCV", level: 80 },
+        { name: "AWS (Lambda, ECS, S3, CloudWatch)", level: 86 },
+        { name: "Docker", level: 84 },
+        { name: "CI/CD Pipelines", level: 83 },
+        { name: "Jenkins and Maven", level: 85 },
       ],
     },
   ],
   [
     {
-      title: "Core Concepts",
+      title: "Architecture and API",
       items: [
-        { name: "Data Structures & Algorithms", level: 95 },
-        { name: "Machine Learning", level: 90 },
-        { name: "Deep Learning", level: 88 },
-        { name: "YOLO Object Detection", level: 80 },
-        { name: "Explainable AI (XAI)", level: 75 },
+        { name: "Microservices", level: 92 },
+        { name: "RESTful APIs", level: 93 },
+        { name: "Design Patterns", level: 88 },
+        { name: "Secure Integrations", level: 86 },
       ],
     },
     {
-      title: "Soft Skills",
+      title: "Delivery Strengths",
       items: [
-        { name: "Teamwork", level: 90 },
-        { name: "Problem Solving", level: 95 },
-        { name: "Creativity", level: 92 },
-        { name: "Adaptability", level: 88 },
-        { name: "Communication", level: 85 },
+        { name: "Performance Optimization", level: 91 },
+        { name: "System Reliability", level: 89 },
+        { name: "Cross-team Collaboration", level: 90 },
+        { name: "Automation Mindset", level: 87 },
       ],
     },
   ],
@@ -151,7 +151,7 @@ export const Skills: React.FC = () => {
         </h2>
         <div className="skills-underline" />
         <p className="skills-description">
-          ✨ Technical expertise blended with creativity — explore my core competencies below.
+          Enterprise backend engineering skills focused on performance, scalability, and secure delivery.
         </p>
       </motion.div>
 
