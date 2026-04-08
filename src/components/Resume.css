@@ -25,6 +25,7 @@
   margin-bottom: 20px;
   letter-spacing: 2px;
   background: var(--resume-grad);
+  background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -38,13 +39,15 @@
 .download-btn {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
   background: var(--resume-accent);
-  padding: 14px 28px;
+  min-width: 220px;
+  padding: 16px 34px;
   border-radius: 12px;
   color: white;
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 1.05rem;
   border: none;
   cursor: pointer;
   transition: 0.3s;

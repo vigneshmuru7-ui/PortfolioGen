@@ -2,7 +2,6 @@ import { motion } from "motion/react";
 import { Download, GraduationCap, Laptop, Layers } from "lucide-react";
 import "./Resume.css";
 
-const resumeViewUrl = "https://drive.google.com/file/d/1ItXPgWIO5P_RwH75AKe4NI50-9iUo4R6/view?usp=sharing";
 const resumeDownloadUrl = "https://drive.google.com/uc?export=download&id=1ItXPgWIO5P_RwH75AKe4NI50-9iUo4R6";
 
 export function Resume() {
@@ -48,9 +47,6 @@ export function Resume() {
           className="resume-download-top"
         >
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <a href={resumeViewUrl} target="_blank" rel="noopener noreferrer" className="download-btn">
-              View Resume
-            </a>
             <a href={resumeDownloadUrl} download className="download-btn">
               <Download size={20} />
               Download Resume
