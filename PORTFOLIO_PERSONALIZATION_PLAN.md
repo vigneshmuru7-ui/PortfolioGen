@@ -135,6 +135,7 @@
 - Added PEGA skill with workspace icon from pega.svg.
 - Updated footer text to: "© 2026 PORTFOLIOGEN AI."
 - Updated Home LeetCode URL to: https://leetcode.com/u/S_Manikandan/
+- Updated Resume View/Download buttons to use new Google Drive folder file: https://drive.google.com/file/d/1ItXPgWIO5P_RwH75AKe4NI50-9iUo4R6/view?usp=sharing
 
 ### Current Owner State
 - Manikandan details are now applied to the portfolio source.

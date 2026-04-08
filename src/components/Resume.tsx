@@ -2,8 +2,8 @@ import { motion } from "motion/react";
 import { Download, GraduationCap, Laptop, Layers } from "lucide-react";
 import "./Resume.css";
 
-const resumeViewUrl = "https://drive.google.com/file/d/1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN/view?usp=sharing";
-const resumeDownloadUrl = "https://drive.google.com/uc?export=download&id=1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN";
+const resumeViewUrl = "https://drive.google.com/file/d/1ItXPgWIO5P_RwH75AKe4NI50-9iUo4R6/view?usp=sharing";
+const resumeDownloadUrl = "https://drive.google.com/uc?export=download&id=1ItXPgWIO5P_RwH75AKe4NI50-9iUo4R6";
 
 export function Resume() {
   const fadeRight = {
