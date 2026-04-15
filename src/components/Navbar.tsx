@@ -52,9 +52,9 @@ export function Navbar() {
               <span className="text-gray-900 dark:text-white font-semibold text-base md:text-lg">
                 Manikandan S
               </span>
-              <span className="text-blue-500 dark:text-purple-100 font-medium text-sm md:text-base">
+              {/*<span className="text-blue-500 dark:text-purple-100 font-medium text-sm md:text-base">
                 Java Backend Developer • Spring Boot Developer • Full Stack Developer
-              </span>
+              </span>*/}
             </div>
           </motion.div>
 

@@ -53,7 +53,7 @@ export function Contact() {
         setSending(false);
       })
       .catch(() => {
-        setStatus("❌ Failed to send message. Please try again.");
+        setStatus("❌ Failed to send message. Please Contact via WhatsApp.");
         setSending(false);
       });
   };
