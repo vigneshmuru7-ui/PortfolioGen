@@ -6,7 +6,7 @@ import { Home } from "./components/Home";
 import { About } from "./components/About";
 import Projects from "./components/Projects";
 import { Skills } from "./components/Skills";
-import  Certificates from "./components/Certificates"; 
+// import  Certificates from "./components/Certificates"; 
 import { Resume } from "./components/Resume";
 import { Contact } from "./components/Contact";
 import { ThemeToggle } from "./components/ThemeToggle";
@@ -48,7 +48,7 @@ export default function App() {
             <Projects />
             <Skills />
             <Resume />
-            <Certificates />
+            {/* <Certificates /> */}
             <Contact />
           </>
         )}
@@ -57,7 +57,7 @@ export default function App() {
       <footer className="relative border-t border-gray-200 dark:border-white/10 py-8">
         <div className="max-w-7xl mx-auto px-6 text-center">
           <p className="text-gray-600 dark:text-white/60">
-            © 2026 Manikandan S.
+            © 2026 Vignesh Murugan.
           </p>
         </div>
       </footer>

@@ -15,16 +15,16 @@ interface HeroProps {
 
 export function Home({ theme }: HeroProps) {
   const roles = [
-    "Senior Java Backend Developer",
-    "Spring Boot Specialist",
-    "AWS Cloud Practitioner",
+    "Associate - Projects",
+    "React.js Developer",
     "Full Stack Developer",
+    "ReactJS Specialist",
   ];
 
   const connectLinks = [
-    { img: linkedinLogo, link: "https://www.linkedin.com/in/manikandan-s-se" },
-    { img: gmailLogo, link: "mailto:manikandann916@gmail.com" },
-    { img: whatsappLogo, link: "https://wa.me/917358504061" },
+    { img: linkedinLogo, link: "https://www.linkedin.com/in/vignesh-murugan-146374176" },
+    { img: gmailLogo, link: "mailto:vigneshmuru7@gmail.com" },
+    { img: whatsappLogo, link: "https://wa.me/919087844102" },
   ];
 
   const workLinks = [
@@ -33,7 +33,7 @@ export function Home({ theme }: HeroProps) {
   ];
 
   const [typedRoles, setTypedRoles] = useState("");
-  const rolesText = "Senior Java Backend Developer | Spring Boot | Microservices | AWS";
+  const rolesText = "Associate - Projects | React.js | Full Stack Developer | Frontend Specialist";
 
   useEffect(() => {
     let i = 0;
@@ -68,7 +68,7 @@ export function Home({ theme }: HeroProps) {
       <motion.div className="hero-content" variants={containerVariants} initial="hidden" animate="visible">
         <motion.h1 className="hero-name" variants={itemVariants}>
           Hi! I’m <br />
-          <span className="gradient-text hero-name-line">MANIKANDAN S</span>
+          <span className="gradient-text hero-name-line">VIGNESH MURUGAN</span>
           <motion.div className="hero-line" variants={itemVariants} />
         </motion.h1>
 
@@ -77,9 +77,9 @@ export function Home({ theme }: HeroProps) {
         </motion.p>
 
         <motion.p className="hero-intro" variants={itemVariants}>
-          Building scalable backend platforms for banking and insurance systems.
-          Delivering secure APIs, cloud-ready services, and reliable high-volume workflows.
-          Turning complex business flows into robust production software.
+          Results-driven and detail-oriented with a proven track record of delivering
+          high-quality software solutions and collaborating with cross functional teams.
+          Seeking to contribute technical expertise and innovative problem-solving skills.
         </motion.p>
 
         <motion.div className="hero-roles" variants={itemVariants}>
@@ -92,9 +92,9 @@ export function Home({ theme }: HeroProps) {
 
         <motion.div className="hero-info" variants={itemVariants}>
           {[
-            { label: "📍 Location", value: "Chennai, Tamil Nadu" },
-            { label: "💼 Expertise", value: "Java, Spring Boot, Microservices, AWS" },
-            { label: "📞 Contact", value: "manikandann916@gmail.com" },
+            { label: "📍 Location", value: "Chennai" },
+            { label: "💼 Expertise", value: "React.js, Node.js, TypeScript" },
+            { label: "📞 Contact", value: "vigneshmuru7@gmail.com" },
           ].map((info, i) => (
             <motion.div key={i} className={`info-card ${info.label.includes("Contact") ? "info-card-contact" : ""}`} whileHover={{ scale: 1.05, y: -3 }} variants={itemVariants}>
               <h4>{info.label}</h4>

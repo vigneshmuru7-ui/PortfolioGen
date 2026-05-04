@@ -4,28 +4,28 @@ import "./projects.css";
 
 const PROJECTS = [
   {
-    title: "🏦 Real-Time Onboarding System",
-    desc: "Engineered onboarding workflows for high-value banking transactions with improved throughput and reliability.",
-    ss: "/TCS.jpg",
-    tech: ["PEGA","Service Bench","Java", "Spring Boot", "Oracle","PostgreSQL","Graphql", "Control-M"],
+    title: "🏦 Campaign Manager Application System",
+    desc: "It is typically a lightweight web-based tool designed to help users plan, create, track, and manage marketing campaigns effectively.",
+    ss: "/TCS.png",
+    tech: ["HTML", "CSS", "JavaScript", "React"],
   },
   {
-    title: "🛡 Investigation Loss Mitigation Platform",
-    desc: "Built cloud-native insurance domain application with scalable microservices and secure service integrations.",
-    ss: "/portfolio.jpg",
-    tech: ["Spring Boot","PostgreSQL","JAVA","Docker","Micro services", "AWS Lambda", "S3", "ECS"],
+    title: "🛡 Template Builder",
+    desc: "It is a modern web tool that allows users to design customizable templates (like invoices, resumes, reports, or certificates) and export them as PDF documents.",
+    ss: "/portfolio.png",
+    tech: ["HTML", "CSS", "JavaScript", "React", "AWS S3"],
   },
   {
-    title: "🏥 Hospital Portal",
-    desc: "Delivered full-stack hospital operations portal with maintainable backend architecture and Vue.js-based frontend integration.",
-    ss: "/photo.jpg",
-    tech: ["Java", "Spring Boot", "Vue.js", "REST APIs"],
+    title: "Gilead Website Redesign",
+    desc: "Led the redesign of Gilead's corporate website, improving user experience and search engine optimization.",
+    ss: "/photo.png",
+    tech: ["HTML", "CSS", "JavaScript", "React", "AWS"],
   },
   {
-    title: "💳 Easy Finance Tracker",
-    desc: "Built an AI-enhanced finance tracker with voice-enabled expense input and analytics-focused backend APIs.",
+    title: "TEVA Pharmacy Inventory Management System",
+    desc: "Built a comprehensive inventory management system for TEVA pharmacies, streamlining stock tracking and order processing across multiple locations.",
     ss: "/ProfileX.png",
-    tech: ["Spring Boot", "React Native","PostgreSQL", "Render","Supabase", "GitHub Copilot"],
+    tech: ["HTML", "CSS", "JavaScript", "React", "Node.js", "MySQL"],
   },
 ];
 
@@ -66,7 +66,7 @@ export default function Projects() {
             visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
           }}
         >
-          Professional backend and full-stack projects aligned with enterprise delivery experience.
+          Professional frontend and full-stack projects aligned with enterprise delivery experience.
         </motion.p>
 
         {/* Grid */}

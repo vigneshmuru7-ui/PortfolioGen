@@ -1,7 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import { motion, useAnimation, useInView } from "framer-motion";
 import "./Skills.css";
-import pegaLogo from "../../pega.svg";
 
 interface SkillRow {
   title: string;
@@ -9,21 +8,26 @@ interface SkillRow {
 }
 
 const SKILLS = [
-  { name: "Java", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
-  { name: "Spring Boot", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" },
   { name: "PostgreSQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
-  { name: "Oracle", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" },
   { name: "SQL Server", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" },
   { name: "AWS", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" },
   { name: "Docker", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
   { name: "Jenkins", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" },
-  { name: "Maven", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" },
   { name: "Git", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
-  { name: "Vue.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" },
   { name: "Postman", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" },
   { name: "Linux", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" },
-  { name: "PEGA", logo: pegaLogo },
   { name: "GitHub Copilot", logo: "https://cdn.simpleicons.org/githubcopilot/00ADEF" },
+  // { name: "VS Code", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
+  { name: "React.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+  { name: "Node.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
+  { name: "JavaScript", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+  { name: "TypeScript", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
+  { name: "HTML5", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
+  { name: "CSS3", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
+  { name: "MySQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
+  { name: "Redux", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" },
+  { name: "Next.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
+  { name: "GraphQL", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" },
 ];
 
 const ROWS: SkillRow[][] = [
@@ -31,26 +35,23 @@ const ROWS: SkillRow[][] = [
     {
       title: "Programming Languages",
       items: [
-        { name: "Java 8/11/17/21", level: 95 },
-        { name: "SQL", level: 88 },
-        { name: "Shell Scripting", level: 82 },
+        { name: "JavaScript", level: 95 },
+        { name: "TypeScript", level: 92 },
       ],
     },
     {
       title: "Frameworks",
       items: [
-        { name: "Spring Boot", level: 94 },
-        { name: "Spring Data JPA", level: 90 },
-        { name: "PEGA", level: 80 },
-        { name: "Vue.js", level: 78 },
+        { name: "React.js", level: 90 },
+        { name: "Node.js", level: 78 },
       ],
     },
     {
       title: "Databases",
       items: [
         { name: "PostgreSQL", level: 88 },
-        { name: "Oracle", level: 90 },
         { name: "SQL Server", level: 82 },
+        { name: "MySQL", level: 88 },
       ],
     },
     {
@@ -59,7 +60,7 @@ const ROWS: SkillRow[][] = [
         { name: "AWS (Lambda, ECS, S3, CloudWatch)", level: 86 },
         { name: "Docker", level: 84 },
         { name: "CI/CD Pipelines", level: 83 },
-        { name: "Jenkins and Maven", level: 85 },
+        { name: "Jenkins", level: 85 },
       ],
     },
   ],
@@ -67,7 +68,6 @@ const ROWS: SkillRow[][] = [
     {
       title: "Architecture and API",
       items: [
-        { name: "Microservices", level: 92 },
         { name: "RESTful APIs", level: 93 },
         { name: "Design Patterns", level: 88 },
         { name: "Secure Integrations", level: 86 },

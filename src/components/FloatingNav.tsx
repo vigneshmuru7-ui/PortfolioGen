@@ -3,9 +3,9 @@ import { Linkedin, Mail, FileText, Phone } from 'lucide-react';
 
 export function FloatingNav() {
   const socialLinks = [
-    { icon: Linkedin, href: 'https://www.linkedin.com/in/manikandan-s-se', label: 'LinkedIn' },
-    { icon: Mail, href: 'mailto:manikandann916@gmail.com', label: 'Email' },
-    { icon: Phone, href: 'https://wa.me/917358504061', label: 'WhatsApp' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/vignesh-murugan-146374176', label: 'LinkedIn' },
+    { icon: Mail, href: 'mailto:vigneshmuru7@gmail.com', label: 'Email' },
+    { icon: Phone, href: 'https://wa.me/919087844102', label: 'WhatsApp' },
     { icon: FileText, href: 'https://drive.google.com/file/d/1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN/view?usp=sharing', label: 'Resume' },
   ];
 

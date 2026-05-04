@@ -102,9 +102,9 @@ export function About() {
   /* ===== COUNTERS ===== */
   const counters = [
     { icon: Code, label: "Professional Projects", value: 4 },
-    { icon: Timer, label: "Years Experience", value: 5 },
-    { icon: Cpu, label: "Core Technologies", value: 14 },
-    { icon: Trophy, label: "Major Certifications", value: 2 },
+    { icon: Timer, label: "Years Experience", value: 6 },
+    { icon: Cpu, label: "Core Technologies", value: 15 },
+    { icon: Trophy, label: "Major Certifications", value: 1 },
   ];
 
   const [countValues, setCountValues] = useState(counters.map(() => 0));
@@ -185,21 +185,23 @@ export function About() {
               </h2>
 
               <p>
-                I am Manikandan S, a performance-driven Java backend developer with over 5 years
-                of experience in banking and insurance domains. I specialize in Spring Boot,
-                microservices architecture, and RESTful APIs for enterprise platforms.
+                I am Vignesh Murugan, a results-driven and detail-oriented Associate - Projects
+                with a proven track record of delivering high-quality software solutions and
+                collaborating with cross functional teams. Seeking to contribute technical
+                expertise and innovative problem-solving skills to a dynamic development team.
               </p>
 
               <p>
-                At Standard Chartered GBS, I focus on optimizing high-volume onboarding and report
-                systems while improving reliability and secure integrations. I have delivered
-                measurable automation improvements in complex downstream workflows.
+                At Cognizant - TEVA Pharmaceuticals, I developed an end-to-end Deal Modelling
+                web application using React.js, enabling business users to evaluate pharmaceutical
+                contracts. I also implemented a Deal Analysis Model dashboard that aggregates
+                contract details and collaborated closely with business stakeholders.
               </p>
 
               <p>
-                My technical focus includes Java 8-21, Spring Data JPA, Oracle and PostgreSQL,
-                AWS services, Docker, CI/CD, and Vue.js collaboration. I enjoy building systems
-                that are maintainable, scalable, and production ready.
+                Previously at Cognizant - Gilead, I resolved complex bugs related to Mega Menu
+                transitions and contributed to the SmartHub module. My technical skills include
+                React JS, Node.js, HTML, CSS, JavaScript, and various modern web technologies.
               </p>
             </div>
           </div>

@@ -44,13 +44,13 @@ export function Navbar() {
           >
             {/* KD Logo (smaller circle) */}
             <div className="w-20 h-20 rounded-full bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-left shrink-0">
-              <span className="text-white font-bold text-lg md:text-xl">MS</span>
+              <span className="text-white font-bold text-lg md:text-xl">VM</span>
             </div>
 
             {/* Name + Subtitle */}
             <div className="flex flex-col">
               <span className="text-gray-900 dark:text-white font-semibold text-base md:text-lg">
-                Manikandan S
+                Vignesh Murugan
               </span>
               {/*<span className="text-blue-500 dark:text-purple-100 font-medium text-sm md:text-base">
                 Java Backend Developer • Spring Boot Developer • Full Stack Developer

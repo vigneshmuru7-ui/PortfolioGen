@@ -2,7 +2,7 @@ import { motion } from "motion/react";
 import { Download, GraduationCap, Laptop, Layers } from "lucide-react";
 import "./Resume.css";
 
-const resumeDownloadUrl = "https://drive.google.com/uc?export=download&id=1ItXPgWIO5P_RwH75AKe4NI50-9iUo4R6";
+const resumeDownloadUrl = "https://drive.google.com/uc?export=download&id=1vTcsNr1apFKfDDeW-wkVXMFO3WwyWRPL";
 
 export function Resume() {
   const fadeRight = {
@@ -69,7 +69,7 @@ export function Resume() {
             transition={{ duration: 0.6 }}
             className="profile-name"
           >
-            Manikandan S
+            Vignesh Murugan
           </motion.h3>
 
           <motion.p
@@ -79,9 +79,9 @@ export function Resume() {
             transition={{ delay: 0.2, duration: 0.7 }}
             className="profile-info"
           >
-            📚 Master of Computer Applications (MCA)<br />
-            📍 Chennai, Tamil Nadu<br />
-            📩 manikandann916@gmail.com | 📱 +91 7358504061
+            📚 Bachelor of Mathematics(Bsc)<br />
+            📍 Chennai<br />
+            📩 vigneshmuru7@gmail.com | 📱 +91 9087844102
           </motion.p>
 
           <motion.p
@@ -91,9 +91,10 @@ export function Resume() {
             transition={{ delay: 0.35, duration: 0.7 }}
             className="profile-summary"
           >
-            Performance-driven Java backend developer with 5+ years of experience in
-            banking and insurance sectors. Specialized in Spring Boot microservices,
-            RESTful APIs, AWS deployments, and high-volume system optimization.
+            Results-driven and detail-oriented Associate - Projects with a proven track
+            record of delivering high-quality software solutions and collaborating with
+            cross functional teams. Specialized in React.js, Node.js, TypeScript, and
+            modern web technologies.
           </motion.p>
         </motion.div>
 
@@ -129,10 +130,10 @@ export function Resume() {
           <div className="resume-list">
             {[
               {
-                degree: "Master of Computer Applications (MCA)",
-                school: "B. S. Abdur Rahman University, Chennai",
+                degree: "Bachelor of Mathematics",
+                school: "Guru Nanak College, Chennai",
                 period: "Completed",
-                detail: "Aggregate: 8.17 CGPA",
+                detail: "Aggregate: 70%",
               },
             ].map((edu, i) => (
               <motion.div
@@ -148,6 +149,81 @@ export function Resume() {
                 <p className="resume-card-period">
                   {edu.period} — <span>{edu.detail}</span>
                 </p>
+              </motion.div>
+            ))}
+          </div>
+        </motion.div>
+
+        {/* WORK EXPERIENCE */}
+        <motion.div
+          variants={fadeLeft}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          className="resume-section-block"
+        >
+          <div className="resume-heading">
+            <motion.div
+              initial={{ scale: 0.6, opacity: 0 }}
+              whileInView={{ scale: 1, opacity: 1 }}
+              transition={{ duration: 0.5 }}
+              viewport={{ once: true }}
+              className="icon-box education-icon"
+            >
+              <GraduationCap className="icon" />
+            </motion.div>
+
+            <motion.h3
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+            >
+              Work Experience
+            </motion.h3>
+          </div>
+
+          <div className="resume-list">
+            {[
+              {
+                degree: "Associate - Projects",
+                school: "Cognizant - TEVA Pharmaceuticals",
+                period: "10/2025 - Present",
+                detail: "Developed an end-to-end Deal Modelling web application using React.js, enabling business users to evaluate pharmaceutical contracts. Implemented Deal Analysis Model dashboard that aggregates contract details. Collaborated closely with business stakeholders to translate complex pricing and contract logic into intuitive UI workflows.",
+              },
+              {
+                degree: "Associate - Projects",
+                school: "Cognizant - Gilead",
+                period: "03/2025 - 09/2025",
+                detail: "Resolved complex bug related to Mega Menu transitions implementing smooth and consistent animation effects. Contributed to SmartHub module developed using HTML, CSS, and JavaScript. Worked on Events Page, News & Notices Page, and Documents Page.",
+              },
+              {
+                degree: "Software Engineer",
+                school: "TNQ Tech",
+                period: "12/2021 - 11/2024",
+                detail: "Transformed XML input into dynamic HTML and CSS for seamless generation of polished PDF outputs. Developed and enhanced UI components using ReactJS, leveraging functional components, hooks, and SPA state management tools.",
+              },
+              {
+                degree: "Research Analyst",
+                school: "Merit",
+                period: "12/2018 - 05/2021",
+                detail: "Enhanced and maintained front-end components using HTML, CSS, ReactJS and JavaScript libraries for a campaign manager application. Resolved complex bugs and optimized performance for audience generation and lead management.",
+              },
+            ].map((exp, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, x: 40 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                transition={{ delay: i * 0.18, duration: 0.6 }}
+                viewport={{ once: true }}
+                className="resume-card"
+              >
+                <h4>{exp.degree}</h4>
+                <p className="resume-card-school">{exp.school}</p>
+                <p className="resume-card-period">
+                  {exp.period}
+                </p>
+                <p className="resume-card-detail">{exp.detail}</p>
               </motion.div>
             ))}
           </div>
@@ -175,10 +251,8 @@ export function Resume() {
 
           <ul className="project-list">
             {[
-              "- Real-Time Onboarding System for high-value banking workflows",
-              "- Investigation Loss Mitigation Platform on AWS",
-              "- Hospital Portal with Spring Boot and Vue.js",
-              "- Easy Finance Tracker with voice-enabled expense tracking",
+              "- Page Central (PDF Creation) - Automated the conversion of XML inputs into dynamic, accessible HTML outputs using ReactJS and CSS",
+              "- Informa (Campaign Manager Application) - Improved front-end features and functionality using HTML, CSS, and JavaScript",
             ].map((project, i) => (
               <motion.li
                 key={i}
@@ -216,9 +290,11 @@ export function Resume() {
 
           <div className="skill-tags">
             {[
-              "Java","Spring Boot","Spring Data JPA","Microservices","RESTful APIs",
-              "AWS","Docker","CI/CD","PostgreSQL","Oracle","SQL Server",
-              "Git","Jenkins","Maven","Vue.js","GitHub Copilot","Postman"
+              "SASS","Babel","Webpack","React JS","Node JS",
+              "HTML5","CSS3","JavaScript","MySQL","Next JS",
+              "Redux","GIT","Jenkins","AWS (EC2, S3)",
+              "Typescript","REST API","Jest","Agile",
+              "React-bootstrap","Jira","DOM"
             ].map((skill, i) => (
               <motion.span
                 key={skill}

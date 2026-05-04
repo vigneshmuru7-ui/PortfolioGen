@@ -59,15 +59,15 @@ export function Contact() {
   };
 
   const contactInfo = [
-    { icon: Mail, label: "Email", value: "manikandann916@gmail.com" },
-    { icon: Phone, label: "Phone", value: "+91 7358504061" },
-    { icon: MapPin, label: "Location", value: "Chennai, Tamil Nadu" },
+    { icon: Mail, label: "Email", value: "vigneshmuru7@gmail.com" },
+    { icon: Phone, label: "Phone", value: "+91 9087844102" },
+    { icon: MapPin, label: "Location", value: "Chennai" },
   ];
 
   const quickLinks = [
-    { icon: Linkedin, url: "https://www.linkedin.com/in/manikandan-s-se" },
-    { icon: Mail, url: "mailto:manikandann916@gmail.com" },
-    { icon: MessageCircle, url: "https://wa.me/917358504061" },
+    { icon: Linkedin, url: "https://www.linkedin.com/in/vignesh-murugan-146374176" },
+    { icon: Mail, url: "mailto:vigneshmuru7@gmail.com" },
+    { icon: MessageCircle, url: "https://wa.me/919087844102" },
     { icon: FileText, url: "https://drive.google.com/file/d/1u3wiXp5PvXbEFcpWCWin9AA9wisnuyYN/view?usp=sharing" },
   ];
 
